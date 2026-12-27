@@ -1,0 +1,6 @@
+{
+  "appId": "com.squad.tag",
+  "appName": "Squad AI Tag",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

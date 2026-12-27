@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <title>Squad AI Tag | Solo</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <header class="topbar">
+      <div class="brand"><span class="dot"></span> SQUAD AI TAG <small>SOLO SURVIVAL</small></div>
+      <div class="stats">
+        <span id="wave">WAVE 1</span>
+        <span id="score">SCORE 0000</span>
+      </div>
+    </header>
+    <section class="vitals">
+      <div class="vital"><label>SHIELD</label><div class="track"><i id="healthFill"></i></div><b id="healthText">100</b></div>
+      <div class="vital"><label>ENERGY</label><div class="track energy"><i id="energyFill"></i></div><b id="energyText">100</b></div>
+    </section>
+    <div id="message" class="message">DRONE TAG SIMULATION</div>
+    <div class="crosshair"><i></i><b></b></div>
+    <div class="bottom-ui">
+      <div class="help">DRAG TO LOOK · TAP A DRONE TO TAG</div>
+      <div class="actions">
+        <button id="pulseBtn" class="action primary">TAG PULSE <small>10 ENERGY</small></button>
+        <button id="boostBtn" class="action">BOOST <small>MOVE</small></button>
+        <button id="medBtn" class="action med">MEDKIT <small id="medCount">2 LEFT</small></button>
+      </div>
+    </div>
+  </div>
+  <div id="startScreen" class="screen">
+    <div class="panel">
+      <div class="eyebrow">ANDROID · 3D ARCADE PROTOTYPE</div>
+      <h1>SQUAD <span>AI TAG</span></h1>
+      <p class="sub">SOLO DRONE SURVIVAL</p>
+      <div class="feature-list">
+        <span>✦ Animated 3D drones</span>
+        <span>✦ Energy tag effects</span>
+        <span>✦ Supply drops & medkits</span>
+        <span>✦ Waves, score & survival</span>
+      </div>
+      <button id="startBtn" class="start">START SOLO</button>
+      <p class="note">Prototype build · Internet is needed for the first dependency install, not during gameplay.</p>
+    </div>
+  </div>
+  <div id="endScreen" class="screen hidden">
+    <div class="panel">
+      <div class="eyebrow">SIMULATION COMPLETE</div>
+      <h1>RUN <span>OVER</span></h1>
+      <p id="finalStats" class="sub">SCORE 0</p>
+      <button id="againBtn" class="start">PLAY AGAIN</button>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
